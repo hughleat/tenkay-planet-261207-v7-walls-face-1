@@ -1,0 +1,10 @@
+{
+  "blockFormat": "TKW1",
+  "fixedLayoutVersion": 5,
+  "compression": "gzip",
+  "face": 1,
+  "graphIdentityVersion": "s2-midpoint-v2",
+  "source": "planet-261207.osm.pbf",
+  "blockCount": 85388,
+  "compressedBytes": 5752229038
+}
